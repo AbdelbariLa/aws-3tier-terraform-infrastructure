@@ -47,8 +47,14 @@
         <mxCell id="0Da83vRNYsrI2diY8wA_-12" parent="0Da83vRNYsrI2diY8wA_-5" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.rds_db_instance_read_replica;fillColor=#2E73B8;gradientColor=none;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="66" width="49.5" x="175" y="34" as="geometry" />
         </mxCell>
-        <mxCell id="0Da83vRNYsrI2diY8wA_-41" parent="0Da83vRNYsrI2diY8wA_-2" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_ec2_instance_contents;strokeColor=#D86613;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#D86613;dashed=0;" value="EC2 instance contents" vertex="1">
-          <mxGeometry height="130" width="130" x="110" y="60" as="geometry" />
+        <mxCell id="0Da83vRNYsrI2diY8wA_-47" parent="0Da83vRNYsrI2diY8wA_-2" style="sketch=0;outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_subnet;strokeColor=#879196;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#879196;dashed=0;" value="Subnet" vertex="1">
+          <mxGeometry height="170" width="265" x="42.5" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="0Da83vRNYsrI2diY8wA_-49" edge="1" parent="0Da83vRNYsrI2diY8wA_-2" source="0Da83vRNYsrI2diY8wA_-48" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="0Da83vRNYsrI2diY8wA_-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0Da83vRNYsrI2diY8wA_-48" parent="0Da83vRNYsrI2diY8wA_-2" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.instances;labelPerimeter=1;points=[[0.2,0.3,0,0,0]];" value="" vertex="1">
+          <mxGeometry height="100" width="100" x="122.5" y="110" as="geometry" />
         </mxCell>
         <mxCell id="0Da83vRNYsrI2diY8wA_-15" parent="0Da83vRNYsrI2diY8wA_-1" style="container=1;collapsible=0;expand=0;recursiveResize=0;html=1;whiteSpace=wrap;strokeColor=#1192E8;fillColor=none;strokeWidth=1" value="" vertex="1">
           <mxGeometry height="250" width="320" x="40" y="280" as="geometry" />
@@ -90,8 +96,11 @@
             <mxPoint x="12" y="12" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="0Da83vRNYsrI2diY8wA_-42" parent="0Da83vRNYsrI2diY8wA_-38" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_ec2_instance_contents;strokeColor=#D86613;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#D86613;dashed=0;" value="EC2 instance contents" vertex="1">
-          <mxGeometry height="130" width="130" x="100" y="70" as="geometry" />
+        <mxCell id="0Da83vRNYsrI2diY8wA_-43" parent="0Da83vRNYsrI2diY8wA_-38" style="sketch=0;outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_subnet;strokeColor=#879196;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#879196;dashed=0;" value="Subnet" vertex="1">
+          <mxGeometry height="170" width="265" x="50" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="0Da83vRNYsrI2diY8wA_-45" parent="0Da83vRNYsrI2diY8wA_-38" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.instances;labelPerimeter=1;points=[[0.2,0.3,0,0,0]];" value="" vertex="1">
+          <mxGeometry height="100" width="100" x="130" y="100" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
